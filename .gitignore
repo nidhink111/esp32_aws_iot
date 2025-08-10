@@ -1,0 +1,11 @@
+# ignore ALL .log files
+*.log
+*.idx
+
+# ignore ALL files in ANY directory named temp
+canisDwarf/build/.cache/clangd/index/
+canisDwarf/build/log/
+canisDwarf/build/esp-idf/
+.metadata/
+canisDwarf/build/
+build/
