@@ -23,7 +23,7 @@ void app_main() {
     gpio_manager_init();
     ESP_ERROR_CHECK(nvs_flash_init());
     wifi_init();
-    sensor_task_init();
+    //sensor_task_init();
     
 
      // Assume Wi-Fi is already connected and config is loaded

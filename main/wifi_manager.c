@@ -85,7 +85,8 @@ static void wifi_event_handler(void* arg, esp_event_base_t event_base,
 	    if (!aws_started)
 	    {
 		    aws_iot_start();
-		   // ota_task_start();
+		    vTaskDelay(1000 / portTICK_PERIOD_MS);
+		    ota_task_start();
 		    aws_started = true;
 		}
 	    
